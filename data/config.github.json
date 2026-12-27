@@ -1,11 +1,11 @@
 {
   "ai": {
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.5-flash-lite",
     "api_key_env": "GOOGLE_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
-    "throttle_sec": 5,
+    "throttle_sec": 2,
     "languages": [
       "en"
     ],
